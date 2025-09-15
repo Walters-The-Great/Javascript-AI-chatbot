@@ -1,0 +1,33 @@
+<!-- client/register.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IT Help Desk Register</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="./logo.jpg" type="image/x-icon">
+</head>
+<body>
+<div class="auth-container">
+    <div id="messageBox"></div>
+    <h2>Create Help Desk Account</h2>
+    <form id="register-form">
+      <input type="text" id="name" placeholder="Full Name" required />
+      <input type="email" id="email" placeholder="Email" required />
+      <input type="password" id="password" placeholder="Password" minlength="6" required />
+      <button type="submit">
+        <div id="register-text">
+          Register
+        </div>
+        <div id="register-spinner" class="spinner" style="display: none;"></div>   
+      </button>
+      <p>Already have an account? <a href="login.html">Login</a>
+      </p>
+    </form>
+    <a href="forgot-password.html">forgot password</a>
+  </div>
+  <script src="auth.js"></script>
+</body>
+</html>
